@@ -2,13 +2,6 @@
 用于储存备份LanWiki的仓库
 
 ---
-title: Lan Wiki
-description: 收录各种奇奇怪怪的Wiki百科
-published: true
-date: 2025-11-08T08:43:32.178Z
-tags: 
-editor: markdown
-dateCreated: 2025-11-07T01:05:27.889Z
 ---
 
 # Lan Wiki 首页
